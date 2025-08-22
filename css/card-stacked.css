@@ -1,0 +1,1 @@
+@media (min-width:62rem){.block-card-stacked .block-cards--2 .block-cards__grid{grid-template-columns:repeat(12,minmax(0,1fr))}}@media (min-width:62rem){.block-card-stacked .block-cards--2 .block-card:nth-child(2n+1){grid-column:2/span 5}}@media (min-width:62rem){.block-card-stacked .block-cards--2 .block-card:nth-child(2n){grid-column:7/span 5}}
